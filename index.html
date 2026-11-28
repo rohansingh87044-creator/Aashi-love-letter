@@ -1,167 +1,175 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Aashi ❤️</title>
-
+<title>Happy Birthday Aashi ❤️</title>
 <style>
 *{box-sizing:border-box}
-
 body{
-  margin:0;
-  background:linear-gradient(145deg,#fff0f5,#ffd9e6,#fff8fb);
-  font-family:Georgia,serif;
-  color:#4b2634;
+ margin:0;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#ffe4ec,#fff0f5,#ffd6e5);
+ color:#713b50;
+ text-align:center;
 }
-
-.wrap{
-  max-width:700px;
-  margin:auto;
-  padding:28px 16px 60px;
-}
-
+.wrap{max-width:720px;margin:auto;padding:24px 16px 55px}
 .card{
-  background:#ffffffdf;
-  border-radius:30px;
-  padding:30px 22px;
-  margin:18px 0;
-  box-shadow:0 15px 45px #8b355326;
-  text-align:center;
+ background:#ffffffdf;
+ border-radius:24px;
+ padding:25px 19px;
+ margin:22px 0;
+ box-shadow:0 8px 28px #b85c7a22;
 }
-
-.heart{
-  font-size:58px;
+h1{color:#c34d79;font-size:34px}
+h2{color:#bd527b;font-size:25px}
+p{line-height:1.8;font-size:17px}
+.hero{padding:45px 15px}
+.heart{font-size:45px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.15)}}
+.memory img{
+ width:100%;
+ max-height:430px;
+ object-fit:cover;
+ border-radius:17px;
 }
-
-.small{
-  letter-spacing:2px;
-  color:#b34d72;
-  font:700 12px system-ui;
-}
-
-h1{
-  font-size:40px;
-  color:#9f365e;
-}
-
-h2{
-  color:#a33d64;
-}
-
-.letter{
-  text-align:left;
-  font-size:18px;
-  line-height:1.85;
-  white-space:pre-line;
-}
-
-.poem{
-  font-size:20px;
-  line-height:2;
-  font-style:italic;
-}
-
+.caption{text-align:left;white-space:pre-line}
 button{
-  background:#b9436c;
-  color:white;
-  border:0;
-  border-radius:30px;
-  padding:14px 25px;
-  font-size:17px;
-  font-weight:bold;
+ border:0;border-radius:30px;padding:14px 23px;
+ background:#c34d79;color:white;font-size:16px;
+ margin:10px;cursor:pointer;
 }
-
-#reply{
-  display:none;
-  margin-top:20px;
-  font-size:20px;
-  color:#a3345e;
-  font-weight:bold;
-}
+.signature{font-size:23px;color:#c34d79;font-weight:bold}
+.small{font-size:13px;color:#98677a}
 </style>
 </head>
-
 <body>
-
 <div class="wrap">
 
-<section class="card">
-  <div class="heart">❤️</div>
-  <div class="small">JUST FOR YOU, AASHI</div>
-  <h1>Meri Pyaari Si Aashi 🥺</h1>
-  <p>Aapke liye... mere dil se ❤️</p>
+<section class="hero">
+ <div class="heart">❤️</div>
+ <p>For My Favourite Person</p>
+ <h1>Happy Birthday Aashi! 🎂</h1>
+ <p>Ek chhota sa surprise, meri sabse special person ke liye...</p>
+ <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+  Open Your Surprise 💌
+ </button>
+</section>
+
+<section class="card" id="letter">
+ <h2>My Birthday Letter 💗</h2>
+ <p>
+ Happy Birthday, meri pyaari Aashi! 🥺❤️
+ 
+ Aap meri life ki un khoobsurat memories ka hissa ho
+ jinhe main kabhi bhoolna nahi chahta.
+ 
+ Aapke saath bitaya hua har chhota moment mere liye
+ bahut special hai. Aapki smile, aapki baatein aur
+ hamari saari memories mere dil ke kareeb hain.
+ 
+ Main chahta hoon ki aapka har birthday khushiyon se
+ bhara ho aur aapke saare dreams poore hon.
+ 
+ Thank you meri life mein itni saari beautiful
+ memories dene ke liye.
+ 
+ I hope ye chhota sa surprise aapke face par smile
+ le aaye. ❤️
+ </p>
+ <div class="signature">Aapka nasamajh sa bachcha ❤️</div>
+</section>
+
+<section class="card memory">
+ <h2>01. The Night I Wish Could Last Forever 🥺</h2>
+ <img src="photo1.jpg" alt="Our first night out">
+ <p class="caption">
+Baby pta h aapko jb aap aur main pehli baar night m bahar gye thae vo bhi itne pyaare pyaare banke 🥺 main aapko dekh kar itna pgl hogya tha ki main bss us din ko wahi rok dena chahta tha vo 6 ghante kb khtm hogye mujhe nhi pta chala aapka mere sath rehna aapki smile ko dekh kr meri shaam kha dhalna .... Maine kasam se usse jyada khoobsurat raat nhi dekhi jaaan .... I love you so much mera bachcha 🥺 💋🥺
+ </p>
+</section>
+
+<section class="card memory">
+ <h2>02. A Morning I Wish I Could Relive ❤️</h2>
+ <img src="photo2.jpg" alt="Our Delhi morning memory">
+ <p class="caption">
+Babu pta h aapko aapke saath park jaake wapas aata tha n toh aisa lagta tha ki thakaan saari utar gyi h ... Aapko jb maine aapke cheeks pr kiss kiya pta h us din main bas yahi sochta raha ki aapke saath bitaya hua woh moment kitna special tha ... You are very special to me and that morning is toooo ❤️❤️
+ </p>
+ <p class="small">Delhi • 7:36 AM</p>
+</section>
+
+<section class="card memory">
+ <h2>03. The Little Surprise I’ll Always Remember 🥹</h2>
+ <img src="photo3.jpg" alt="Our surprise photo">
+ <p class="caption">
+Baby pta h jab Chavi aur Gaurav ki photo tumne piche se click kri thi toh main soch rha tha mann hi mann ki kaash hamari bhi koi click krdeta toh ek memory ke roop m hamari photo hojati aur tbhi Chavi ne bola snap dekh Aashi and jb maine dekha toh main andar se khushi ke maare naach rhaa tha and I was so happy that time. Agar aap akele hote na toh aapko hug karke apni khushi zaroor batata meri jaan ... 🥺🥺
+
+Kabhi-kabhi bina maange mili hui memories sabse zyada special ban jaati hain, aur mere liye ye unmein se ek hai. ❤️
+ </p>
+</section>
+
+<section class="card memory">
+ <h2>04. A Dream That Became Our Memory ❤️</h2>
+ <img src="photo4.jpg" alt="Our hands and your gift">
+ <p class="caption">
+Pta h babu jab meri gf nhi thi na toh main sochta tha jb bhi banegi toh main uske sath vo sb krunga jo maine kbhi apni imagination main socha tha. Aur vo sab aapke sath krke bahut acha lgta h. Ye meri sbse khaas imagination thi ki meri bandi aur mere haath ki photo ho. Aur ye photo m kbhi nhi bhool skta kyuki isme vo gift h jo maine aapko diya tha ... It's one of my favourite photos babu 🥺💋🥺
+
+Jo kabhi sirf meri imagination thi, aaj woh meri favourite memories mein se ek hai… aur us memory mein aap ho, isliye woh itni khaas hai. ❤️
+ </p>
+</section>
+
+<section class="card memory">
+ <h2>05. The Day You Felt Like Mine ❤️</h2>
+ <img src="photo5.jpg" alt="A special day together">
+ <p class="caption">
+Babu, aapko yaad hai jab aapne mujhe Snap bheja tha aur bola tha, “Rohan, dekh Snap par kuch bheja hai”? Toh jab maine woh dekha, mujhe samajh hi nahi aaya ki kya ho gaya! Us time meri heartbeat bahut tez ho gayi thi. Mujhe darr bhi lag raha tha ki aap mere baare mein kya soch rahe honge...
+
+Par jab maine ye photo dekhi, toh mujhe bahut achha laga ki aapko sab pasand aaya... And you like me! 🥺❤️
+
+Ye din main kabhi nahi bhool sakta, kyunki us din maine aapko pehli baar apna mehsoos kiya tha, jaaa... Love you, mera Shona babu! 💋💋💋
+
+Us din sirf ek photo nahi mili thi mujhe, balki ek aisa ehsaas mila tha jise main hamesha apne dil ke kareeb rakhunga. 🥹❤️
+ </p>
 </section>
 
 <section class="card">
-  <h2>💌 Ek baat dil se</h2>
+ <h2>One Last Thing... 💌</h2>
+ <p>
+Aashi, ye paanch photos sirf pictures nahi hain.
+Ye hamari woh memories hain jinhe main baar-baar
+dekhna chahta hoon.
 
-  <div class="letter">
-Mujhe pta h ki maine aapka dil dukhaya...
-ye baat nhi thi ki mujhe aap pr trust nhi h babu.
-
-Vo jb aapne boldiya ki “ohh no sorry”...
-toh mujhe laga shyd bhool gyi hogi jldi jldi main.
-
-Main toh naraz bhi nhi hua tha, bs nautanki kr rha tha 😭
-kyuki mujhe pta tha ki agar aap abhi lena bhool bhi gye hoge,
-toh aatein-aatein kuch kuch le hi loge.
-
-Mujhe aise thodi bhool jaoge...
-jaise main aapko kabhi bhi kahi bhi jaakar nhi bhoolta,
-waise aap bhi kahi bhi jaoge mere baarein mein toh sochoge hi. ❤️
-
-So babu, I am so sorry for what I did.
-Aisa hua, ye meri nasamjhi hai...
-ab aisa nhi hoga.
-
-Vo meri babu ki mujhe samjhayi huyi samajhdari hogi 😄❤️
-
-Aap mere liye bahut special ho, Aashi.
-Aur haan... main aapka wahi nasamajh sa bachcha hoon. 🫶
-  </div>
+Thank you for being a part of these moments.
+Happy Birthday once again! ❤️
+ </p>
+ <div class="heart">💗</div>
+ <div class="signature">Aapka nasamajh sa bachcha</div>
 </section>
 
-<section class="card">
-  <h2>🌸 Aapke liye</h2>
-
-  <div class="poem">
-Mushkil tha tera mujhe mil jana...
-Aas thi meri tujhe apna banana...
-Pyaar tha tera mujhe teri taraf le aana...
-Ishq hai mera tujhe har baar manana...
-
-Ab toh zindagi ki yahi hai tamanna,
-tere dil mein rehna aur tera ho jana. 🥺❤️
-  </div>
-</section>
-
-<section class="card">
-  <h2>🥺 Bas ek chhoti si request</h2>
-
-  <p>
-    Agar aapko acha lage toh mujhe bas<br>
-    <b>“I love you”</b> ❤️<br>
-    bol dena...
-    main samajh jaunga ki meri cutipie ne mujhe maaf kar diya. 🥺🫶
-  </p>
-
-  <button onclick="document.getElementById('reply').style.display='block'">
-    I Love You ❤️
-  </button>
-
-  <div id="reply">
-    Mera cutipie mujhe maaf kar gaya... 🥺❤️<br>
-    Thank you, Aashi. 🫶
-  </div>
-</section>
-
-<section class="card">
-  <p>Forever yours,</p>
-  <h2>Main aapka nasamajh sa bachcha ❤️</h2>
-</section>
-
+<button onclick="playMusic()">Play Our Little Tune 🎵</button>
+<p class="small">Made with lots of love ❤️</p>
 </div>
 
+<script>
+let audioContext;
+function playMusic(){
+ if(!audioContext){
+  audioContext=new (window.AudioContext||window.webkitAudioContext)();
+ }
+ const notes=[523.25,659.25,783.99,659.25,587.33,698.46,783.99];
+ notes.forEach((freq,i)=>{
+  const osc=audioContext.createOscillator();
+  const gain=audioContext.createGain();
+  osc.frequency.value=freq;
+  osc.type="sine";
+  gain.gain.setValueAtTime(0.0001,audioContext.currentTime+i*.35);
+  gain.gain.exponentialRampToValueAtTime(.12,audioContext.currentTime+i*.35+.04);
+  gain.gain.exponentialRampToValueAtTime(.0001,audioContext.currentTime+i*.35+.28);
+  osc.connect(gain);gain.connect(audioContext.destination);
+  osc.start(audioContext.currentTime+i*.35);
+  osc.stop(audioContext.currentTime+i*.35+.3);
+ });
+}
+</script>
 </body>
 </html>
